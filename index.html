@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jemaine Nelson - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <div id="welcome-box" class="welcome-box">
+        <p id="welcome-text">Welcome to Jemaine A. Nelson Portfolio!</p>
+        <button onclick="hideWelcome()" class="btn">Close</button>
+    </div>
+
+    
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    
+    <section id="home">
+        <img src="profile.jpg" alt="Profile picture of Jemaine A. Nelson">
+        <h1>Jemaine A. Nelson</h1>
+        <h2>Information Technology Student</h2>
+        <p>
+            Hello! I am an aspiring software developer passionate about technology, programming, and creating solutions to real-world problems.
+        </p>
+    </section>
+
+    
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am currently pursuing a degree in Information Technology. 
+            I enjoy learning new technologies and developing applications that solve everyday problems. 
+            And learning new systems and code learning the reason on how it works.
+        </p>
+
+        <div class="card">
+            <h3>Education</h3>
+            <ul>
+                <li>BS Information Technology - Mapúa Malayan Colleges Laguna</li>
+                <li>Senior High School - Rogationist College silang</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Personal Interests</h3>
+            
+            <button id="toggle-btn" onclick="toggleInterests()" class="btn">Hide Interests</button>
+            <ul id="interests-list">
+                <li>Watching anime (Apothecary Diaries, Frieren: Beyond Journey’s End and more)</li>
+                <li>Playing video games (Valorant, Minecraft, etc)</li>
+                <li>Playing sports (Basketball, Volleyball, etc)</li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="card">
+            <h3>Programming Languages</h3>
+            <ul>
+                <li class="skill-tag">Python</li>
+                <li class="skill-tag">Java</li>
+                <li class="skill-tag">C#</li>
+                <li class="skill-tag">C++</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <ul>
+                <li class="skill-tag">HTML</li>
+                <li class="skill-tag">CSS</li>
+                <li class="skill-tag">JavaScript</li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="card">
+            <h3>JCEIGHT Electronic Invoicing System</h3>
+            <p>
+                A simple application designed to manage Invoice records and receipt information.
+            </p>
+            <p>Technologies Used:</p>
+            <ul>
+                <li class="skill-tag">C++</li>
+                <li class="skill-tag">QT Creator</li>
+            </ul>
+            <br>
+            <a href="https://github.com" class="btn">View Project</a>
+        </div>
+    </section>
+
+    
+    <section id="experience">
+        <h2>Experience and Achievements</h2>
+
+        <div class="card">
+            <h3>Academic Achievements</h3>
+            <ul>
+                <li>Consistent Academic Awardee</li>
+                <li>Dean's List Awardee</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Organizations</h3>
+            <ul>
+                <li>Member - Computer Information Organization</li>
+                <li>Member - Programming Club</li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <section id="certifications">
+        <h2>Certifications and Training</h2>
+
+        <div class="card">
+            <h3>Introduction to Python Programming</h3>
+            <p>Issued by: Example Learning Platform</p>
+            <p>Year: 2026</p>
+            <a href="https://example.com" class="btn">View Certificate</a>
+        </div>
+    </section>
+
+    
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:nelsonjemaine13@gmail.com">nelsonjemaine13@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com">Visit My GitHub</a></p>
+        <p>LinkedIn: <a href="https://linkedin.com">Visit My LinkedIn</a></p>
+    </section>
+
+    
+    <footer>
+        
+        <p>&copy; <span id="year">2026</span> Jemaine A. Nelson. All Rights Reserved.</p>
+        
+        <button onclick="scrollToTop()" class="btn">Back to Top</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
